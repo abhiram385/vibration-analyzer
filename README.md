@@ -2,7 +2,7 @@
 
 Early fault detection in industrial machinery using FFT-based vibrational analysis on a single ESP32 with an MPU-6050 MEMS accelerometer.
 
-> **v2 available:** DSP offloaded to STM32F401 ARM Cortex-M4 — see [`v2_stm32_esp32/`](../v2_stm32_esp32/README.md)
+> **v2 available:** DSP offloaded to STM32F401 ARM Cortex-M4 — see [`v2_stm32_esp32/`](v2_stm32_esp32/README.md)
 
 ---
 
@@ -155,7 +155,7 @@ Install via Arduino Library Manager or PlatformIO.
 ## Setup
 
 1. Clone this repository
-2. Open `vibration_analyzer_esp32.ino` in Arduino IDE
+2. Open `v1_esp32/vibration_analyzer_esp32_v1/vibration_analyzer_esp32_v1.ino` in Arduino IDE
 3. Set your Wi-Fi credentials:
    ```c
    const char* ssid = "YOUR_WIFI";

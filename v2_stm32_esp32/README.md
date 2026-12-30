@@ -148,8 +148,8 @@ Same fault signature as v1 — DC motor with controlled mechanical imbalance:
 
 | File | Description |
 |------|-------------|
-| `vibration_analyzer_stm32_commented.c` | STM32F401 HAL C code — full DSP pipeline |
-| `vibration_analyzer_esp32_v2.ino` | ESP32 Arduino code — UART receive + HTTP dashboard |
+| `stm32/stm32_dsp_node.c` | STM32F401 HAL C code — full DSP pipeline |
+| `esp32/vibration_analyzer_v2/vibration_analyzer_v2.ino` | ESP32 Arduino code — UART receive + HTTP dashboard |
 
 ---
 
